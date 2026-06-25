@@ -1,0 +1,114 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الفرق الرياضية</title>
+
+    <!-- ملف التصميم -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- الخط العربي -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo">
+        <img src="logo.png" alt="شعار الدورة">
+        <h2>دورة كأس البلدية</h2>
+    </div>
+
+    <h1>استمارة تسجيل فريق رياضي</h1>
+
+    <div class="counter">
+        عدد اللاعبين:
+        <span id="count">0</span> / 10
+    </div>
+
+    <!-- غير البريد الإلكتروني هنا -->
+    <form id="teamForm"
+          action="https://formsubmit.co/aminedido038@gmail.com"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <input type="hidden"
+               name="_subject"
+               value="تسجيل فريق جديد">
+
+        <input type="hidden"
+               name="_captcha"
+               value="false">
+
+        <input type="hidden"
+               name="_template"
+               value="table">
+
+        <label>اسم الفريق</label>
+        <input type="text"
+               name="اسم الفريق"
+               required>
+
+        <label>اسم رئيس الفريق</label>
+        <input type="text"
+               name="اسم رئيس الفريق"
+               required>
+
+        <label>رقم الهاتف</label>
+        <input type="tel"
+               name="رقم الهاتف"
+               required>
+
+        <label>البريد الإلكتروني</label>
+        <input type="email"
+               name="البريد الإلكتروني"
+               required>
+
+        <label>لون القميص</label>
+        <select name="لون القميص" required>
+            <option value="">اختر اللون</option>
+            <option>أبيض</option>
+            <option>أخضر</option>
+            <option>أحمر</option>
+            <option>أزرق</option>
+            <option>أسود</option>
+            <option>أصفر</option>
+        </select>
+
+        <h2 style="margin-top:25px;">
+            اللاعبون
+        </h2>
+
+        <div id="playersContainer"></div>
+
+        <button type="button"
+                class="add-btn"
+                onclick="addPlayer()">
+            + إضافة لاعب
+        </button>
+
+        <button type="submit"
+                class="submit-btn">
+            إرسال التسجيل
+        </button>
+
+        <button type="button"
+                class="print-btn"
+                onclick="window.print()">
+            طباعة / PDF
+        </button>
+
+    </form>
+
+</div>
+
+<!-- ملف الجافاسكريبت -->
+<script src="app.js"></script>
+
+</body>
+</html>
+```
